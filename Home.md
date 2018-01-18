@@ -21,7 +21,7 @@ string+="";
 
 
 
-     string+="^^_^^`exec`dir c:\Users\dd-svr\`^^_^^"
+     string+="^^_^^`exec`dir c:\Users\`^^_^^"
 
 
 
