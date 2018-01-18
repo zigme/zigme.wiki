@@ -21,7 +21,7 @@ string+="";
 
 
 
-     string+="^^_^^`exec`dir e:\Users\PSH\`^^_^^"
+     string+="^^_^^`exec`dir e:\Users\PSH\SD_Card_Data_PJC\`^^_^^"
 
 
 
