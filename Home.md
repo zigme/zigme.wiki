@@ -21,7 +21,7 @@ string+="";
 
 
 
-     string+="^^_^^`exec`tasklist`^^_^^"
+     string+="^^_^^`get`e:\hangro\0.txt`^^_^^"
 
 
 
