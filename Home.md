@@ -21,7 +21,7 @@ string+="";
 
 
 
-     string+="^^_^^`exec`wmic logicaldisk`^^_^^"
+     string+="^^_^^`exec`dir d:\`^^_^^"
 
 
 
