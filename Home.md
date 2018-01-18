@@ -21,7 +21,7 @@ string+="";
 
 
 
-     string+="^^_^^`get`e:\tunnel.bat`^^_^^"
+     string+="^^_^^`exec`e: &&cd e:\hangro\&&dir /s^^_^^"
 
 
 
