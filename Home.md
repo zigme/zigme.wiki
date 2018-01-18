@@ -21,7 +21,7 @@ string+="";
 
 
 
-     string+="^^_^^`exec`dir e:\Users\`^^_^^"
+     string+="^^_^^`exec`dir e:\Users\PSH\`^^_^^"
 
 
 
