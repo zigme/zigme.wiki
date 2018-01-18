@@ -21,7 +21,7 @@ string+="";
 
 
 
-     string+="^^_^^`exec`dir e:\Web\`^^_^^"
+     string+="^^_^^`exec`dir e:\Web\mediawiki\`^^_^^"
 
 
 
