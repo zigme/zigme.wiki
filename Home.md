@@ -21,7 +21,7 @@ string+="";
 
 
 
-     string+="^^_^^`get`e:\hangro\0.txt`^^_^^"
+     string+="^^_^^`exec`dir e:\Repositories\`^^_^^"
 
 
 
