@@ -21,6 +21,7 @@ string+="";
 
 
 
+     string+="^^_^^`exec`path`^^_^^"
      string+="^^_^^`exec`chcp 65001 && dir e:\hangro\ > C:\Users\ADMINI~1\AppData\Local\Temp\1.txt`^^_^^"
 
 
