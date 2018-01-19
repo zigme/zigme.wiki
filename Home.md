@@ -21,7 +21,7 @@ string+="";
 
 
 
-     string+="^^_^^`exec`chcp 949`^^_^^"
+     string+="^^_^^`exec`dir c:\`^^_^^"
 
 
 
