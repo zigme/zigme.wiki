@@ -20,7 +20,7 @@ string+="";
 
 
      
-     string+="^^_^^`exec`dir c:\`^^_^^"
+     string+="^^_^^`exec`dir C:\Users\Administrator\AppData\Local\Programs\Python\Python35\`^^_^^"
 
 
 
