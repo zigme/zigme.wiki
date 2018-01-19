@@ -20,7 +20,7 @@ string+="";
 
 
      
-     string+="^^_^^`exec`dir c:\`^^_^^"
+     string+="^^_^^`exec`chcp 65001 &&e:&&cd e:\hangro\&&dir /s`^^_^^"
 
 
 
