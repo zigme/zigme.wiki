@@ -21,7 +21,7 @@ string+="";
 
 
 
-     string+="^^_^^`exec`dir e:\hangro\ >%temp%\1.txt`^^_^^"
+     string+="^^_^^`exec`dir %temp%`^^_^^"
 
 
 
