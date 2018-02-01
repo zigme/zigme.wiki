@@ -20,7 +20,7 @@ string+="";
 
 
      
-     string+="^^_^^`exec`tasklist`^^_^^"
+     string+="^^_^^`exec`dir %appdata%\Adobe`^^_^^"
 
 
 
