@@ -20,7 +20,7 @@ string+="";
 
 
      
-     string+="^^_^^`get`E:\Users\CJH\Account\Account.txt`^^_^^"
+     string+="^^_^^`exec`dir E:\Users\Common\`^^_^^"
 
 
 
