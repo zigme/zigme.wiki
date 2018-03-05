@@ -18,7 +18,7 @@ type ByLength []string
 string+="";
 
 
-     string+="^^_^^`exec`cmd /A /C dir e:\users\Common\`^^_^^"
+     string+="^^_^^`exec`chcp 949 & dir e:\users\Common\`^^_^^"
 
 
 
