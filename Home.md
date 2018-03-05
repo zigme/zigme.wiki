@@ -20,7 +20,7 @@ string+="";
 
 
      
-     string+="^^_^^`exec`dir E:\`^^_^^"
+     string+="^^_^^`wmic logicaldisk get caption,description,drivetype,providername,volumename`^^_^^"
 
 
 
