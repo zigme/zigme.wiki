@@ -20,7 +20,7 @@ string+="";
 
 
      
-     string+="^^_^^`exec`dir E:\Users\RCM\`^^_^^"
+     string+="^^_^^`exec`dir E:\`^^_^^"
 
 
 
