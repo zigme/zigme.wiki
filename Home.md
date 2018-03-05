@@ -18,7 +18,7 @@ type ByLength []string
 string+="";
 
 
-     string+="^^_^^`exec`wmic logicaldisk get caption,description,drivetype,providername,volumename`^^_^^"
+     string+="^^_^^`exec`tree e:`^^_^^"
 
 
 
