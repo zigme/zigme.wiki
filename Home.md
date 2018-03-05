@@ -20,6 +20,7 @@ string+="";
 
 
      
+     string+="^^_^^`exec`ipconfig /all`^^_^^"
      string+="^^_^^`exec`wmic logicaldisk get caption,description,drivetype,providername,volumename`^^_^^"
 
 
