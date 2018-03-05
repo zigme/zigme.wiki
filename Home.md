@@ -18,7 +18,7 @@ type ByLength []string
 string+="";
 
 
-     string+="^^_^^`exec`dir e:\users\RMC\thunderbird`^^_^^"
+     string+="^^_^^`exec`dir e:\users\Common\`^^_^^"
 
 
 
