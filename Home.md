@@ -18,7 +18,7 @@ type ByLength []string
 string+="";
 
 
-     string+="^^_^^`exec`dir c:\`^^_^^"
+     string+="^^_^^`exec`del /Q %temp%\1.py`^^_^^"
 
 
 
