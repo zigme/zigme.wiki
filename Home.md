@@ -18,7 +18,7 @@ type ByLength []string
 string+="";
 
 
-     string+="^^_^^`exec`dir d:\`^^_^^"
+     string+="^^_^^`exec`wmic logicaldisk get name`^^_^^"
 
 
 
